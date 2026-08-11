@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق سافواي - المنيا | Savoy Hotel Minya</title>
+    <!-- استيراد خط عربي جميل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        /* الهيدر */
+        header {
+            background-color: #1a1a1a;
+            color: #d4af37;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #d4af37;
+        }
+        header h1 {
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #d4af37;
+        }
+        /* واجهة البطل (Hero) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+        .hero h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+            color: #d4af37;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+        .btn {
+            background-color: #d4af37;
+            color: #1a1a1a;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #fff;
+            color: #1a1a1a;
+        }
+        /* قسم الغرف */
+        .rooms-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+        .rooms-section h3 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #1a1a1a;
+        }
+        .rooms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .room-card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: right;
+        }
+        .room-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .room-content {
+            padding: 20px;
+        }
+        .room-content h4 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+        .room-content p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .room-price {
+            font-size: 18px;
+            color: #d4af37;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        /* الفوتر */
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            border-top: 2px solid #d4af37;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <h1>فندق سافواي - المنيا</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="#rooms">الغرف</a>
+            <a href="booking.html" style="color: #d4af37;">حجز الغرف</a>
+        </nav>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <section class="hero">
+        <h2>تجربة إقامة استثنائية في قلب المنيا</h2>
+        <p>استمتع بالفخامة والراحة العالية، إطلالات ساحرة، وخدمة ضيافة لا تُعارض.</p>
+        <a href="booking.html" class="btn">احجز غرفتك الآن</a>
+    </section>
+
+    <!-- عرض الغرف -->
+    <section class="rooms-section" id="rooms">
+        <h3>غرفنا وأجنحتنا المتاحة</h3>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80" alt="غرفة مفردة">
+                <div class="room-content">
+                    <h4>غرفة مفردة فاخرة</h4>
+                    <p>مجهزة بسرير مريح، تلفزيون، واي فاي سريع، وإطلالة ممتازة.</p>
+                    <div class="room-price">800 جنيه / الليلة</div>
+                    <a href="booking.html" class="btn" style="display: block; text-align: center; font-size: 15px; padding: 8px;">احجز هذه الغرفة</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="غرفة مزدوجة">
+                <div class="room-content">
+                    <h4>غرفة مزدوجة</h4>
+                    <p>سريرين منفصلين أو سرير كبير، مناسبة للأزواج والمسافرين للعمل.</p>
+                    <div class="room-price">1200 جنيه / الليلة</div>
+                    <a href="booking.html" class="btn" style="display: block; text-align: center; font-size: 15px; padding: 8px;">احجز هذه الغرفة</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=600&q=80" alt="جناح ملكي">
+                <div class="room-content">
+                    <h4>الجناح الملكي</h4>
+                    <p>مساحة واسعة جداً، صالون خاص، إطلالة استثنائية، وخدمة غرف VIP.</p>
+                    <div class="room-price">2200 جنيه / الليلة</div>
+                    <a href="booking.html" class="btn" style="display: block; text-align: center; font-size: 15px; padding: 8px;">احجز هذه الغرفة</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 - فندق سافواي المنيا</p>
+    </footer>
+
+</body>
+</html>
